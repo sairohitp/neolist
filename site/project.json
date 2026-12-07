@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/neolist",
+  "branch": "main",
+  "title": "neolist",
+  "description": "Material 3 to-do list with nested checklists, AI sub-task suggestions and Firebase cloud sync.",
+  "accent": "#c92a2a",
+  "app": "https://sairohitp.github.io/neolist/"
+}
